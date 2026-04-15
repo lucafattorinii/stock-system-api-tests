@@ -1,6 +1,6 @@
 # Stock System API Tests
 
-API Automation Testing para el Stock Purchase Backend - Parte de un portfolio completo de QA Engineering.
+Suite de API Automation Testing que he desarrollado para el Stock Purchase Backend como parte de mi portfolio de QA Engineering.
 
 ## 🚀 Tecnologías
 
@@ -99,11 +99,11 @@ mvn allure:serve
 
 ## 📊 Métricas de Tests
 
-- **Total de Test Cases**: 34
+- **Total de Test Cases**: 50
 - **Cobertura de Endpoints**: 100%
 - **Códigos de Estado HTTP**: 200, 201, 400, 401, 404, 422
-- **Escenarios Positivos**: 15
-- **Escenarios Negativos**: 19
+- **Escenarios Positivos**: 23
+- **Escenarios Negativos**: 27
 
 ## 🧪 Ejemplo de Test Case
 
@@ -144,7 +144,7 @@ void testValidUserLogin() {
 
 ## 🎯 Propósito del Proyecto
 
-Este proyecto demuestra capacidades de **API Automation Testing**:
+He desarrollado este proyecto para demostrar mis capacidades en **API Automation Testing**:
 
 - ✅ **API Testing**: RestAssured + JUnit 5
 - ✅ **Test Design**: Test Cases estructurados
@@ -157,6 +157,7 @@ Este proyecto demuestra capacidades de **API Automation Testing**:
 - ✅ **Authentication Tests**: Completos (8 tests)
 - ✅ **Product Tests**: Completos (13 tests)
 - ✅ **Supplier Tests**: Completos (13 tests)
+- ✅ **Purchase Order Tests**: Completos (16 tests)
 - ✅ **Base Infrastructure**: Completa
 - ✅ **Documentation**: Completa
 
@@ -168,6 +169,7 @@ Este proyecto testea el backend: [stock-purchase-backend](https://github.com/luc
 - **Authentication**: `/api/auth/*` (3 endpoints)
 - **Products**: `/api/products/*` (9 endpoints)
 - **Suppliers**: `/api/suppliers/*` (5 endpoints)
+- **Purchase Orders**: `/api/purchase-orders/*` (10 endpoints)
 
 ## 📄 Licencia
 
@@ -175,9 +177,9 @@ Este proyecto es para fines demostrativos y educativos.
 
 ---
 
-**Parte del portfolio QA Engineering que incluye:**
-- ✅ **Backend**: [stock-purchase-backend](https://github.com/lucafattorinii/stock-purchase-backend)
-- ✅ **API Testing**: Este repositorio
-- 🔄 **UI Testing**: [stock-system-ui-tests](https://github.com/lucafattorinii/stock-system-ui-tests)
-- 🔄 **Performance Testing**: [stock-system-performance-tests](https://github.com/lucafattorinii/stock-system-performance-tests)
-- 🔄 **QA Documentation**: [stock-system-qa-docs](https://github.com/lucafattorinii/stock-system-qa-docs)
+**Parte del portfolio QA que incluye:**
+-  **Backend**: [stock-purchase-backend](https://github.com/lucafattorinii/stock-purchase-backend)
+-  **API Testing**: Este repositorio
+-  **UI Testing**: [stock-system-ui-tests](https://github.com/lucafattorinii/stock-system-ui-tests)
+-  **Performance Testing**: [stock-system-performance-tests](https://github.com/lucafattorinii/stock-system-performance-tests)
+-  **QA Documentation**: [stock-system-qa-docs](https://github.com/lucafattorinii/stock-system-qa-docs)
